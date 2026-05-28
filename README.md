@@ -7,3 +7,5 @@
 
                                             i only hang out at docks
                                           i either use h&yy or st skins
+                                          
+[rentry](https://rentry.co/Custard-Massacre)
